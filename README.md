@@ -6,7 +6,15 @@
 
 Entry for the make.fun bounty [Your Keys Locked Themselves Inside - One-Sentence Excuse](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01).
 
-`main.py` writes the keys' one-sentence excuse to `/output/entry.txt`.
+The brief asks for exactly one sentence in the keys' own voice:
+the excuse they would make for locking themselves inside while
+their owner stands at the door. This entry has them confess it
+was deliberate, a bid for one quiet morning without being jangled,
+puddle-dropped, or blamed for a door that was supposedly fixed
+back in March.
+
+`main.py` writes that single sentence to `/output/entry.txt`,
+creating the output directory first if it does not exist yet.
 
 Run it with:
 
